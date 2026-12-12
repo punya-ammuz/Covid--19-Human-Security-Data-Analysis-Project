@@ -5,7 +5,6 @@
 The COVID-19 pandemic significantly disrupted employment opportunities, individual earnings, household income and access to essential resources. These disruptions created considerable socioeconomic challenges, affecting financial stability, livelihoods and household food security.
 
 This project presents a comprehensive data analytics study of the socioeconomic impact of COVID-19 using real-world survey data from the **COVID-19 and Human Security** dataset.
-
 The project follows an end-to-end data analytics workflow, beginning with raw data ingestion and data quality assessment, followed by data cleaning, preprocessing, feature engineering, exploratory data analysis (EDA), statistical analysis and interactive data visualization.
 
 The analysis focuses on three major reference periods:

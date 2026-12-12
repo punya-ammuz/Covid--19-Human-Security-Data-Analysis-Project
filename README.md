@@ -353,13 +353,9 @@ The analysis includes:
 - Respondent age distribution.
 - Gender distribution.
 - Educational qualification distribution.
-- Family size distribution.
 - Employment status distribution.
 - Occupational distribution.
 - Individual income impact categories.
-- Previous job recovery.
-- Food consumption reduction.
-- Hunger during and after lockdown.
 
 ### 9.2 Bivariate Analysis
 
@@ -370,10 +366,7 @@ The analysis includes:
 - Individual income comparison across pandemic reference periods.
 - Family employment comparison before COVID-19 and during the survey period.
 - Income changes across age groups.
-- Gender-based differences in individual income changes.
-- Relationship between family size and household income.
 - Relationship between income impact and hunger during lockdown.
-- Comparison of employment and income recovery patterns.
 
 ### 9.3 Multivariate Analysis
 
@@ -383,14 +376,11 @@ The analysis includes:
 
 - Combined influence of age and gender on individual income changes.
 - Household income differences across age and gender categories.
-- Combined relationship between income change, employment change and hunger.
+- Relationship Between Employment, Income and Food Insecurity
 - Relationships among demographic, employment and income variables.
 - Spearman correlation analysis.
-- Household income differences across age groups and hunger categories.
-- Employment recovery across gender categories.
-- Income change distribution across educational categories.
 
----
+------------------------------------------------------------
 
 ## 10. Statistical Analysis Techniques
 

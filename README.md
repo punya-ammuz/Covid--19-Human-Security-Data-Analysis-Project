@@ -730,7 +730,7 @@ The project delivers:
 - Analytical insights and conclusions.
 - Professional project documentation.
 --------------------------------------------------------------
-## 18. Conclusion
+## 17. Conclusion
 
 This project investigated the socioeconomic impact of COVID-19 on employment, individual income, household income and human security through comprehensive exploratory data analysis of 2,830 survey respondents.
 
@@ -746,7 +746,7 @@ The project highlights how data analytics can transform complex and inconsistent
 
 --------------------------------------------------------------
 
-## 19. Skills Demonstrated
+## 18. Skills Demonstrated
 
 - Python Programming
 - Data Cleaning
@@ -766,7 +766,7 @@ The project highlights how data analytics can transform complex and inconsistent
 - Technical Documentation
 --------------------------------------------------------------
 
-## 21. Dataset Source and Acknowledgements
+## 19. Dataset Source and Acknowledgements
 
 **Dataset:** COVID-19 and Human Security
 
